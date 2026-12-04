@@ -4,17 +4,25 @@
     "path": "@PredictiveHistory",
     "url": "https://www.youtube.com/@PredictiveHistory/videos"
   },
-  "last_discovery_change_at": "2026-11-22T19:52:21.683Z",
+  "last_discovery_change_at": "2026-12-04T21:01:43.430Z",
   "sources": [
+    {
+      "video_id": "ErPOGZcUDlI",
+      "title": "Geo-Strategy Update #12:  Jensen's Back. Now It's War",
+      "url": "https://www.youtube.com/watch?v=ErPOGZcUDlI",
+      "published_at": null,
+      "discovered_at": "2026-12-04T21:01:43.430Z",
+      "status": "needs-transcript",
+      "last_attempt_at": "2026-12-04T21:01:45.882Z",
+      "last_error": "ERROR: [youtube] ErPOGZcUDlI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+    },
     {
       "video_id": "WeaQ0P1sjUY",
       "title": "Global Meet-Up #9 (Toyko):  Enter the Kabbalah",
       "url": "https://www.youtube.com/watch?v=WeaQ0P1sjUY",
       "published_at": null,
       "discovered_at": "2026-11-22T19:52:21.683Z",
-      "status": "needs-transcript",
-      "last_attempt_at": "2026-11-22T19:52:23.832Z",
-      "last_error": "ERROR: [youtube] WeaQ0P1sjUY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      "status": "needs-transcript"
     },
     {
       "video_id": "rvvKZ619Ses",

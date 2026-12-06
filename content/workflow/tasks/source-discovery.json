@@ -4,17 +4,25 @@
     "path": "@PredictiveHistory",
     "url": "https://www.youtube.com/@PredictiveHistory/videos"
   },
-  "last_discovery_change_at": "2026-12-04T21:01:43.430Z",
+  "last_discovery_change_at": "2026-12-06T07:52:19.773Z",
   "sources": [
+    {
+      "video_id": "dd3dXZcgJ0o",
+      "title": "Substack Founding Members Livestream#:3  My Personal Journey",
+      "url": "https://www.youtube.com/watch?v=dd3dXZcgJ0o",
+      "published_at": null,
+      "discovered_at": "2026-12-06T07:52:19.773Z",
+      "status": "needs-transcript",
+      "last_attempt_at": "2026-12-06T07:52:21.936Z",
+      "last_error": "ERROR: [youtube] dd3dXZcgJ0o: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+    },
     {
       "video_id": "ErPOGZcUDlI",
       "title": "Geo-Strategy Update #12:  Jensen's Back. Now It's War",
       "url": "https://www.youtube.com/watch?v=ErPOGZcUDlI",
       "published_at": null,
       "discovered_at": "2026-12-04T21:01:43.430Z",
-      "status": "needs-transcript",
-      "last_attempt_at": "2026-12-04T21:01:45.882Z",
-      "last_error": "ERROR: [youtube] ErPOGZcUDlI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      "status": "needs-transcript"
     },
     {
       "video_id": "WeaQ0P1sjUY",

@@ -4,17 +4,25 @@
     "path": "@PredictiveHistory",
     "url": "https://www.youtube.com/@PredictiveHistory/videos"
   },
-  "last_discovery_change_at": "2026-12-08T18:51:09.547Z",
+  "last_discovery_change_at": "2026-12-10T23:11:50.566Z",
   "sources": [
+    {
+      "video_id": "zUDVdXFEXPw",
+      "title": "Kabbalah #2:  Web of Power",
+      "url": "https://www.youtube.com/watch?v=zUDVdXFEXPw",
+      "published_at": null,
+      "discovered_at": "2026-12-10T23:11:50.566Z",
+      "status": "needs-transcript",
+      "last_attempt_at": "2026-12-10T23:11:52.437Z",
+      "last_error": "ERROR: [youtube] zUDVdXFEXPw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+    },
     {
       "video_id": "BsdK3BekJZs",
       "title": "Kabbalah #1:  In the Beginning",
       "url": "https://www.youtube.com/watch?v=BsdK3BekJZs",
       "published_at": null,
       "discovered_at": "2026-12-08T18:51:09.547Z",
-      "status": "needs-transcript",
-      "last_attempt_at": "2026-12-08T18:51:12.234Z",
-      "last_error": "ERROR: [youtube] BsdK3BekJZs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      "status": "needs-transcript"
     },
     {
       "video_id": "dd3dXZcgJ0o",
